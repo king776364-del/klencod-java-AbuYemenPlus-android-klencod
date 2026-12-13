@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">واتساب أبو يمن بلس</string>
+    <string name="login_title">أهلاً بك</string>
+    <string name="login_subtitle">سجّل الدخول بحساب Google لتبدأ المراسلة</string>
+    <string name="login_google">المتابعة باستخدام Google</string>
+    <string name="login_privacy">سياسة الخصوصية</string>
+    <string name="login_not_configured">لم يُضبط التطبيق بعد: عدّل BASE_URL و GOOGLE_WEB_CLIENT_ID في ملف Config.java ثم أعد البناء.</string>
+    <string name="login_failed">فشل تسجيل الدخول (رمز %1$d). تأكد من إعدادات Google OAuth وبصمة SHA-1.</string>
+    <string name="login_cancelled">تم إلغاء تسجيل الدخول</string>
+    <string name="chats_empty">لا توجد محادثات بعد.\nاضغط «محادثة جديدة» وأدخل بريد صديقك المسجّل في التطبيق.</string>
+    <string name="new_chat">محادثة جديدة</string>
+    <string name="new_chat_title">بدء محادثة</string>
+    <string name="new_chat_message">أدخل البريد الإلكتروني لحساب Google الخاص بالشخص (يجب أن يكون قد سجّل الدخول للتطبيق).</string>
+    <string name="start">بدء</string>
+    <string name="cancel">إلغاء</string>
+    <string name="menu_privacy">سياسة الخصوصية</string>
+    <string name="menu_signout">تسجيل الخروج</string>
+    <string name="menu_delete">حذف الحساب</string>
+    <string name="signout_confirm">هل تريد تسجيل الخروج؟</string>
+    <string name="delete_confirm_title">حذف الحساب نهائياً</string>
+    <string name="delete_confirm_message">سيتم حذف حسابك وجميع رسائلك ومحادثاتك نهائياً ولا يمكن التراجع.</string>
+    <string name="delete">حذف</string>
+    <string name="yes">نعم</string>
+    <string name="message_hint">اكتب رسالة</string>
+    <string name="send">إرسال</string>
+    <string name="you_prefix">أنت: </string>
+    <string name="network_error">تعذر الاتصال بالسيرفر. تحقق من الإنترنت.</string>
+</resources>
