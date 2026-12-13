@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "895854655235",
+    "project_id": "abuyemenplus",
+    "storage_bucket": "abuyemenplus.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:895854655235:android:33b44097ad88b88d431b36",
+        "android_client_info": {
+          "package_name": "space.manus.yemenplus.t004373909905805"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "895854655235-g37tne660skhp85cg5k4b7rukkf846ct.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNqAuw49ZHSK6PYzV4SqF6PoSSy39mE-U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "895854655235-g37tne660skhp85cg5k4b7rukkf846ct.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
